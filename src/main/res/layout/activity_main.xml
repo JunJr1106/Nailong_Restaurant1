@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="#FFFF00"
+    app:layout_constraintBottom_toBottomOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toTopOf="parent" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="15dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:src="@drawable/nailong_logo"
+            android:scaleType="centerCrop"
+            android:contentDescription="Nailong logo"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nailong Cafe"
+            android:textSize="35sp"
+            android:textColor="#964B00"
+            android:gravity="center"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Soft, Sweet, Yellow and Juice all made by NAILONG"
+            android:textSize="15sp"
+            android:textColor="#964B00"
+            android:gravity="center"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="8888 Dragon Lane, Baltimore, MD\n 11am - 10pm\n 410-814-8888"
+            android:textSize="15sp"
+            android:textColor="#964B00"
+            android:gravity="center"
+            android:lineSpacingExtra="5dp"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/nameInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter your name"
+            android:layout_marginTop="20dp"/>
+
+        <Button
+            android:id="@+id/enterButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome!"
+            android:textColor="#964B00"
+            android:backgroundTint="#FFC107"/>
+
+        <TextView
+            android:id="@+id/welcomeText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to Nailong Cafe!"
+            android:textSize="15sp"
+            android:textColor="#964B00"
+            android:gravity="center"
+            android:layout_marginTop="5dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reserve a table"
+            android:textSize="20sp"
+            android:textColor="#964B00"
+            android:gravity="center"
+            android:layout_marginTop="20dp"/>
+
+        <CalendarView
+            android:id="@+id/calendarView"
+            android:layout_width="match_parent"
+            android:layout_height="320dp"/>
+
+        <TextView
+            android:id="@+id/reservationText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No date pick"
+            android:textSize="15sp"
+            android:textColor="#964B00"
+            android:layout_gravity="center"
+            android:layout_marginBottom="5dp"/>
+
+
+        <Button
+            android:id="@+id/menuButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Menu"
+            android:textColor="#964B00"
+            android:backgroundTint="#FFC107"/>
+
+
+
+
+
+
+
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
